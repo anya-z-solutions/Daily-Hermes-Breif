@@ -1,0 +1,701 @@
+{
+ "brief": "Daily Hermes Brief",
+ "schema_version": 1,
+ "date": "2026-12-11",
+ "generated_at_utc": "2026-12-11T14:52:45+00:00",
+ "conventions": "Facts only. The brief is dated by UK calendar date; all times are UTC. Prices are USD per million tokens. Tiers: act = worth acting on, note = worth knowing.",
+ "parts": [
+  {
+   "part": 1,
+   "title": "Nous Portal model catalogue changes",
+   "source": "https://inference-api.nousresearch.com/v1/models",
+   "checked_at_utc": "2026-12-11T14:52:45+00:00",
+   "status": "ok",
+   "compared_against": "2026-12-10",
+   "model_count": 409,
+   "changes": [
+    {
+     "type": "price_increase",
+     "tier": "note",
+     "id": "deepseek/deepseek-v4-pro-0813",
+     "name": "DeepSeek: DeepSeek V4 Pro 0813",
+     "side": "prompt",
+     "previous_per_1m": 0.1247,
+     "current_per_1m": 0.55,
+     "increase_pct": 341.1
+    }
+   ],
+   "expiry_rollcall": [
+    {
+     "id": "inclusionai/ling-3.0-flash-vl",
+     "expiration_date": "2026-12-15"
+    },
+    {
+     "id": "mistralai/codestral-2508",
+     "expiration_date": "2026-12-31"
+    },
+    {
+     "id": "mistralai/codestral-2508:batch",
+     "expiration_date": "2026-12-31"
+    },
+    {
+     "id": "z-ai/glm-4.5",
+     "expiration_date": "2026-12-31"
+    },
+    {
+     "id": "z-ai/glm-4.5v",
+     "expiration_date": "2026-12-31"
+    },
+    {
+     "id": "openai/gpt-4o-2024-05-13",
+     "expiration_date": "2027-01-13"
+    }
+   ],
+   "unparseable_models": [],
+   "notes": []
+  },
+  {
+   "part": 2,
+   "title": "Model of the day",
+   "status": "ok",
+   "model": {
+    "id": "tencent/hy4",
+    "name": "Tencent: Hy4",
+    "provider": "Tencent",
+    "listed_on_portal": "2026-11-04",
+    "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
+    "context_length": 1048576,
+    "max_output_tokens": 65536,
+    "input_modalities": [
+     "text",
+     "image"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "reasoning_efforts": [
+     "high",
+     "low",
+     "none"
+    ],
+    "knowledge_cutoff": null,
+    "expiration_date": null,
+    "pricing_usd_per_1m": {
+     "input": 0.1668,
+     "output": 0.5002,
+     "cache_read": 0.0084,
+     "list_input": 0.834,
+     "list_output": 2.501,
+     "list_cache_read": 0.042,
+     "input_discount_pct": 80.0,
+     "output_discount_pct": 80.0
+    },
+    "discount_end_date": null,
+    "hugging_face": {
+     "id": "tencent/Hy4",
+     "author": "tencent",
+     "licence": "other",
+     "base_model": null,
+     "pipeline": "image-text-to-text",
+     "library": "transformers",
+     "repository_created": "2026-10-29",
+     "last_modified": "2026-11-26",
+     "downloads_last_30_days": 10818,
+     "likes": 192,
+     "gated": false,
+     "papers": [
+      {
+       "arxiv_id": "2512.02556",
+       "title": "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models",
+       "published": "2025-12-02",
+       "url": "https://arxiv.org/abs/2512.02556"
+      },
+      {
+       "arxiv_id": "2603.12201",
+       "title": "IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse",
+       "published": "2026-03-12",
+       "url": "https://arxiv.org/abs/2603.12201"
+      }
+     ],
+     "spaces_listed": 4,
+     "space_examples": [
+      "fastgpu/vram-and-gpu-cost-calculator",
+      "quantid/huggingface-official-benchmark-leaderboards",
+      "zoom-ai/hle-leaderboard"
+     ],
+     "discussions": {
+      "total": 9,
+      "closed": 0
+     }
+    },
+    "benchmarks": [],
+    "notes": [
+     "The catalogue gives no end date for this discount.",
+     "No benchmark figures in the sources consulted."
+    ],
+    "sources": [
+     "https://inference-api.nousresearch.com/v1/models (tencent/hy4)",
+     "https://huggingface.co/tencent/Hy4",
+     "https://arxiv.org/abs/2512.02556",
+     "https://arxiv.org/abs/2603.12201"
+    ]
+   },
+   "text": null,
+   "notes": []
+  },
+  {
+   "part": 3,
+   "title": "AI security news",
+   "status": "ok",
+   "window_start_utc": "2026-12-08T14:52:45+00:00",
+   "window_end_utc": "2026-12-11T14:52:45+00:00",
+   "hermes_status": {
+    "package": "hermes-agent",
+    "latest_release": "1.0.2",
+    "latest_release_source": "GitHub release tag v1.0.2",
+    "pypi_latest": "0.19.0",
+    "pypi_latest_date": "2026-07-20",
+    "advisories_total": 12,
+    "fixed": [
+     "GHSA-wm96-9gfh-vvgq",
+     "GHSA-238w-f66p-w349",
+     "GHSA-33qv-c5qm-799v",
+     "GHSA-cv5c-mh6j-wvp9",
+     "GHSA-pgp4-xr4j-h5cg",
+     "GHSA-4pqm-j46f-795x",
+     "GHSA-99f9-j8r3-p853",
+     "GHSA-mv8x-fg99-32mf",
+     "GHSA-8hwc-9vw4-p6q9"
+    ],
+    "no_fix_named": [
+     "GHSA-5p65-6hm5-c89p",
+     "GHSA-pmqc-57g8-c22c",
+     "GHSA-xq8w-9jvx-gm3v"
+    ],
+    "no_fix_named_affecting_latest_release": [],
+    "minimum_version_clearing_fixed_advisories": "0.21.1",
+    "advisories": [
+     {
+      "id": "GHSA-wm96-9gfh-vvgq",
+      "status": "fixed",
+      "affected": "< 0.11.0",
+      "reach": "network, no login, no user action, low complexity",
+      "impact_cia": "low/low/low",
+      "cve": "CVE-2026-9368",
+      "cwe": [
+       "CWE-269",
+       "CWE-526"
+      ],
+      "category": "CWE-269 (Improper Privilege Management), CWE-526 (Exposure of Sensitive Information Through Environment Variables)",
+      "severity": "MODERATE",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "access_and_impact": "attack vector network; complexity low; privileges required none; user interaction none; confidentiality impact low; integrity impact low; availability impact low",
+      "fixed_in": "0.11.0",
+      "last_affected": null,
+      "affects_latest_release": false,
+      "published": "2026-05-26",
+      "url": "https://osv.dev/vulnerability/GHSA-wm96-9gfh-vvgq"
+     },
+     {
+      "id": "GHSA-238w-f66p-w349",
+      "status": "fixed",
+      "affected": "< 0.15.0",
+      "reach": "network, no login, no user action, low complexity",
+      "impact_cia": "low/low/low",
+      "cve": "CVE-2026-9353",
+      "cwe": [
+       "CWE-74"
+      ],
+      "category": "CWE-74 (Injection)",
+      "severity": "MODERATE",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "access_and_impact": "attack vector network; complexity low; privileges required none; user interaction none; confidentiality impact low; integrity impact low; availability impact low",
+      "fixed_in": "0.15.0",
+      "last_affected": null,
+      "affects_latest_release": false,
+      "published": "2026-05-26",
+      "url": "https://osv.dev/vulnerability/GHSA-238w-f66p-w349"
+     },
+     {
+      "id": "GHSA-33qv-c5qm-799v",
+      "status": "fixed",
+      "affected": "< 0.15.0",
+      "reach": "network, low-privilege login, no user action, low complexity",
+      "impact_cia": "low/low/low",
+      "cve": "CVE-2026-10223",
+      "cwe": [
+       "CWE-74"
+      ],
+      "category": "CWE-74 (Injection)",
+      "severity": "LOW",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "access_and_impact": "attack vector network; complexity low; privileges required low; user interaction none; confidentiality impact low; integrity impact low; availability impact low",
+      "fixed_in": "0.15.0",
+      "last_affected": null,
+      "affects_latest_release": false,
+      "published": "2026-06-01",
+      "url": "https://osv.dev/vulnerability/GHSA-33qv-c5qm-799v"
+     },
+     {
+      "id": "GHSA-cv5c-mh6j-wvp9",
+      "status": "fixed",
+      "affected": "< 0.15.0",
+      "reach": "local access, low-privilege login, no user action, low complexity",
+      "impact_cia": "low/low/low",
+      "cve": "CVE-2026-9369",
+      "cwe": [
+       "CWE-697"
+      ],
+      "category": "CWE-697 (Incorrect Comparison)",
+      "severity": "LOW",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "access_and_impact": "attack vector local; complexity low; privileges required low; user interaction none; confidentiality impact low; integrity impact low; availability impact low",
+      "fixed_in": "0.15.0",
+      "last_affected": null,
+      "affects_latest_release": false,
+      "published": "2026-05-26",
+      "url": "https://osv.dev/vulnerability/GHSA-cv5c-mh6j-wvp9"
+     },
+     {
+      "id": "GHSA-pgp4-xr4j-h5cg",
+      "status": "fixed",
+      "affected": "< 0.15.0",
+      "reach": "network, no login, no user action, low complexity",
+      "impact_cia": "low/low/low",
+      "cve": "CVE-2026-9366",
+      "cwe": [
+       "CWE-74"
+      ],
+      "category": "CWE-74 (Injection)",
+      "severity": "MODERATE",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "access_and_impact": "attack vector network; complexity low; privileges required none; user interaction none; confidentiality impact low; integrity impact low; availability impact low",
+      "fixed_in": "0.15.0",
+      "last_affected": null,
+      "affects_latest_release": false,
+      "published": "2026-05-26",
+      "url": "https://osv.dev/vulnerability/GHSA-pgp4-xr4j-h5cg"
+     },
+     {
+      "id": "GHSA-4pqm-j46f-795x",
+      "status": "fixed",
+      "affected": "< 0.16.0",
+      "reach": "network, no login, no user action, low complexity",
+      "impact_cia": "none/none/high",
+      "cve": "CVE-2026-53869",
+      "cwe": [
+       "CWE-306"
+      ],
+      "category": "CWE-306 (Missing Authentication for Critical Function)",
+      "severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "access_and_impact": "attack vector network; complexity low; privileges required none; user interaction none; confidentiality impact none; integrity impact none; availability impact high",
+      "fixed_in": "0.16.0",
+      "last_affected": null,
+      "affects_latest_release": false,
+      "published": "2026-06-17",
+      "url": "https://osv.dev/vulnerability/GHSA-4pqm-j46f-795x"
+     },
+     {
+      "id": "GHSA-99f9-j8r3-p853",
+      "status": "fixed",
+      "affected": "< 0.16.0",
+      "reach": "local access, low-privilege login, no user action, low complexity",
+      "impact_cia": "high/none/none",
+      "cve": "CVE-2026-53870",
+      "cwe": [
+       "CWE-276"
+      ],
+      "category": "CWE-276 (Incorrect Default Permissions)",
+      "severity": "MODERATE",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "access_and_impact": "attack vector local; complexity low; privileges required low; user interaction none; confidentiality impact high; integrity impact none; availability impact none",
+      "fixed_in": "0.16.0",
+      "last_affected": null,
+      "affects_latest_release": false,
+      "published": "2026-06-17",
+      "url": "https://osv.dev/vulnerability/GHSA-99f9-j8r3-p853"
+     },
+     {
+      "id": "GHSA-mv8x-fg99-32mf",
+      "status": "fixed",
+      "affected": "< 0.18.0",
+      "reach": "network, no login, no user action, high complexity",
+      "impact_cia": "low/low/low",
+      "cve": "CVE-2026-10222",
+      "cwe": [
+       "CWE-74"
+      ],
+      "category": "CWE-74 (Injection)",
+      "severity": "LOW",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "access_and_impact": "attack vector network; complexity high; privileges required none; user interaction none; confidentiality impact low; integrity impact low; availability impact low",
+      "fixed_in": "0.18.0",
+      "last_affected": null,
+      "affects_latest_release": false,
+      "published": "2026-06-01",
+      "url": "https://osv.dev/vulnerability/GHSA-mv8x-fg99-32mf"
+     },
+     {
+      "id": "GHSA-8hwc-9vw4-p6q9",
+      "status": "fixed",
+      "affected": ">= 0.20.1, < 0.21.1",
+      "reach": "network, high-privilege login, no user action, low complexity",
+      "impact_cia": "high/high/high",
+      "cve": "CVE-2026-144411",
+      "cwe": [
+       "CWE-78",
+       "CWE-862"
+      ],
+      "category": "CWE-78 (OS Command Injection), CWE-862 (Missing Authorisation)",
+      "severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "access_and_impact": "attack vector network; complexity low; privileges required high; user interaction none; confidentiality impact high; integrity impact high; availability impact high",
+      "fixed_in": "0.21.1",
+      "last_affected": null,
+      "affects_latest_release": false,
+      "published": "2026-12-10",
+      "url": "https://osv.dev/vulnerability/GHSA-8hwc-9vw4-p6q9"
+     },
+     {
+      "id": "GHSA-5p65-6hm5-c89p",
+      "status": "no_fix_named_latest_beyond_range",
+      "affected": ">= 0.15.0, <= 0.19.0",
+      "reach": "network, low-privilege login, no user action, low complexity",
+      "impact_cia": "low/low/low",
+      "cve": "CVE-2026-14625",
+      "cwe": [
+       "CWE-693"
+      ],
+      "category": "CWE-693",
+      "severity": "LOW",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "access_and_impact": "attack vector network; complexity low; privileges required low; user interaction none; confidentiality impact low; integrity impact low; availability impact low",
+      "fixed_in": null,
+      "last_affected": "0.19.0",
+      "affects_latest_release": false,
+      "published": "2026-07-04",
+      "url": "https://osv.dev/vulnerability/GHSA-5p65-6hm5-c89p"
+     },
+     {
+      "id": "GHSA-pmqc-57g8-c22c",
+      "status": "no_fix_named_latest_beyond_range",
+      "affected": "<= 0.19.0",
+      "reach": "network, no login, no user action, low complexity",
+      "impact_cia": "none/none/low",
+      "cve": "CVE-2026-10224",
+      "cwe": [
+       "CWE-400"
+      ],
+      "category": "CWE-400 (Uncontrolled Resource Consumption)",
+      "severity": "MODERATE",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "access_and_impact": "attack vector network; complexity low; privileges required none; user interaction none; confidentiality impact none; integrity impact none; availability impact low",
+      "fixed_in": null,
+      "last_affected": "0.19.0",
+      "affects_latest_release": false,
+      "published": "2026-06-01",
+      "url": "https://osv.dev/vulnerability/GHSA-pmqc-57g8-c22c"
+     },
+     {
+      "id": "GHSA-xq8w-9jvx-gm3v",
+      "status": "no_fix_named_latest_beyond_range",
+      "affected": "<= 0.19.0",
+      "reach": "network, no login, no user action, low complexity",
+      "impact_cia": "low/low/low",
+      "cve": "CVE-2026-10221",
+      "cwe": [
+       "CWE-74"
+      ],
+      "category": "CWE-74 (Injection)",
+      "severity": "MODERATE",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "access_and_impact": "attack vector network; complexity low; privileges required none; user interaction none; confidentiality impact low; integrity impact low; availability impact low",
+      "fixed_in": null,
+      "last_affected": "0.19.0",
+      "affects_latest_release": false,
+      "published": "2026-06-01",
+      "url": "https://osv.dev/vulnerability/GHSA-xq8w-9jvx-gm3v"
+     }
+    ]
+   },
+   "threat_picture": {
+    "nvd_cves_published": [
+     {
+      "keyword": "prompt injection",
+      "windows": [
+       {
+        "start": "2026-11-11",
+        "end": "2026-12-11",
+        "count": 31,
+        "check_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=prompt%20injection&pubStartDate=2026-11-11T00:00:00.000Z&pubEndDate=2026-12-11T00:00:00.000Z&resultsPerPage=1"
+       },
+       {
+        "start": "2026-10-12",
+        "end": "2026-11-11",
+        "count": 23,
+        "check_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=prompt%20injection&pubStartDate=2026-10-12T00:00:00.000Z&pubEndDate=2026-11-11T00:00:00.000Z&resultsPerPage=1"
+       },
+       {
+        "start": "2026-09-12",
+        "end": "2026-10-12",
+        "count": 15,
+        "check_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=prompt%20injection&pubStartDate=2026-09-12T00:00:00.000Z&pubEndDate=2026-10-12T00:00:00.000Z&resultsPerPage=1"
+       }
+      ],
+      "change_pct_vs_previous_window": 35
+     },
+     {
+      "keyword": "LLM",
+      "windows": [
+       {
+        "start": "2026-11-11",
+        "end": "2026-12-11",
+        "count": 116,
+        "check_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=LLM&pubStartDate=2026-11-11T00:00:00.000Z&pubEndDate=2026-12-11T00:00:00.000Z&resultsPerPage=1"
+       },
+       {
+        "start": "2026-10-12",
+        "end": "2026-11-11",
+        "count": 33,
+        "check_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=LLM&pubStartDate=2026-10-12T00:00:00.000Z&pubEndDate=2026-11-11T00:00:00.000Z&resultsPerPage=1"
+       },
+       {
+        "start": "2026-09-12",
+        "end": "2026-10-12",
+        "count": 29,
+        "check_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=LLM&pubStartDate=2026-09-12T00:00:00.000Z&pubEndDate=2026-10-12T00:00:00.000Z&resultsPerPage=1"
+       }
+      ],
+      "change_pct_vs_previous_window": 252
+     },
+     {
+      "keyword": "AI agent",
+      "windows": [
+       {
+        "start": "2026-11-11",
+        "end": "2026-12-11",
+        "count": 79,
+        "check_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=AI%20agent&pubStartDate=2026-11-11T00:00:00.000Z&pubEndDate=2026-12-11T00:00:00.000Z&resultsPerPage=1"
+       },
+       {
+        "start": "2026-10-12",
+        "end": "2026-11-11",
+        "count": 30,
+        "check_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=AI%20agent&pubStartDate=2026-10-12T00:00:00.000Z&pubEndDate=2026-11-11T00:00:00.000Z&resultsPerPage=1"
+       },
+       {
+        "start": "2026-09-12",
+        "end": "2026-10-12",
+        "count": 49,
+        "check_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=AI%20agent&pubStartDate=2026-09-12T00:00:00.000Z&pubEndDate=2026-10-12T00:00:00.000Z&resultsPerPage=1"
+       }
+      ],
+      "change_pct_vs_previous_window": 163
+     },
+     {
+      "keyword": "Model Context Protocol",
+      "windows": [
+       {
+        "start": "2026-11-11",
+        "end": "2026-12-11",
+        "count": 27,
+        "check_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=Model%20Context%20Protocol&pubStartDate=2026-11-11T00:00:00.000Z&pubEndDate=2026-12-11T00:00:00.000Z&resultsPerPage=1"
+       },
+       {
+        "start": "2026-10-12",
+        "end": "2026-11-11",
+        "count": 25,
+        "check_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=Model%20Context%20Protocol&pubStartDate=2026-10-12T00:00:00.000Z&pubEndDate=2026-11-11T00:00:00.000Z&resultsPerPage=1"
+       },
+       {
+        "start": "2026-09-12",
+        "end": "2026-10-12",
+        "count": 61,
+        "check_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=Model%20Context%20Protocol&pubStartDate=2026-09-12T00:00:00.000Z&pubEndDate=2026-10-12T00:00:00.000Z&resultsPerPage=1"
+       }
+      ],
+      "change_pct_vs_previous_window": 8
+     }
+    ],
+    "exploited_ai_software": {
+     "ai_entries_total": 13,
+     "kev_entries_total": 1825,
+     "ai_added_last_90_days": 1,
+     "ai_added_previous_90_days": 6,
+     "prompt_injection_entries": 0,
+     "most_recent": [
+      {
+       "cve": "CVE-2026-40217",
+       "vendor": "BerriAI",
+       "product": "LiteLLM",
+       "date_added": "2026-11-18",
+       "cwe": [
+        "CWE-420"
+       ],
+       "reference": "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p",
+       "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217"
+      },
+      {
+       "cve": "CVE-2026-59822",
+       "vendor": "BerriAI",
+       "product": "LiteLLM",
+       "date_added": "2026-09-02",
+       "cwe": [
+        "CWE-287",
+        "CWE-306"
+       ],
+       "reference": "https://github.com/BerriAI/litellm/security/advisories/GHSA-7488-6r32-c95q",
+       "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-59822"
+      },
+      {
+       "cve": "CVE-2026-64849",
+       "vendor": "MLflow",
+       "product": "MLflow",
+       "date_added": "2026-08-19",
+       "cwe": [
+        "CWE-918"
+       ],
+       "reference": "https://github.com/mlflow/mlflow/pull/24258",
+       "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-64849"
+      }
+     ],
+     "check_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    }
+   },
+   "findings": [
+    {
+     "id": "CVE-2026-42330",
+     "aliases": [],
+     "scope": "general",
+     "affected": [
+      "labring FastGPT: < 4.18.0"
+     ],
+     "cwe": [
+      "CWE-693"
+     ],
+     "cwe_names": {},
+     "severity": "HIGH",
+     "cvss": {
+      "version": "4.0",
+      "score": 8.7,
+      "severity": "HIGH"
+     },
+     "fixed_in": [],
+     "nvd_patch_reference": false,
+     "published": "2026-12-09T20:25:10+00:00",
+     "exploited": false,
+     "sources": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-42330",
+      "https://www.cve.org/CVERecord?id=CVE-2026-42330"
+     ],
+     "found_via": [
+      "NVD keyword 'LLM'",
+      "NVD keyword 'AI agent'"
+     ],
+     "paragraph": "CVE-2026-42330. Scope: general AI and agent software. Affected: labring FastGPT: < 4.18.0. Category: CWE-693. Severity: High, CVSS 4.0 base score 8.7. Exploitation: Not confirmed: not in CISA's Known Exploited Vulnerabilities catalogue at 2026-12-11T14:52:45+00:00. Patch: No fixed version stated in the source. Published: 2026-12-09. Found via: NVD keyword 'LLM'; NVD keyword 'AI agent'. Source: https://nvd.nist.gov/vuln/detail/CVE-2026-42330, https://www.cve.org/CVERecord?id=CVE-2026-42330."
+    },
+    {
+     "id": "CVE-2026-149091",
+     "aliases": [],
+     "scope": "general",
+     "affected": [
+      "Kochava-Studios witsy: up to 3.5.2 inclusive"
+     ],
+     "cwe": [
+      "CWE-94"
+     ],
+     "cwe_names": {
+      "CWE-94": "Improper Control of Generation of Code ('Code Injection')"
+     },
+     "severity": "HIGH",
+     "cvss": {
+      "version": "4.0",
+      "score": 8.7,
+      "severity": "HIGH"
+     },
+     "fixed_in": [],
+     "nvd_patch_reference": false,
+     "published": "2026-12-09T20:24:59+00:00",
+     "exploited": false,
+     "sources": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-149091",
+      "https://www.cve.org/CVERecord?id=CVE-2026-149091"
+     ],
+     "found_via": [
+      "NVD keyword 'prompt injection'"
+     ],
+     "paragraph": "CVE-2026-149091. Scope: general AI and agent software. Affected: Kochava-Studios witsy: up to 3.5.2 inclusive. Category: CWE-94 (Improper Control of Generation of Code ('Code Injection')). Severity: High, CVSS 4.0 base score 8.7. Exploitation: Not confirmed: not in CISA's Known Exploited Vulnerabilities catalogue at 2026-12-11T14:52:45+00:00. Patch: No fixed version stated in the source. Published: 2026-12-09. Found via: NVD keyword 'prompt injection'. Source: https://nvd.nist.gov/vuln/detail/CVE-2026-149091, https://www.cve.org/CVERecord?id=CVE-2026-149091."
+    },
+    {
+     "id": "CVE-2026-129310",
+     "aliases": [],
+     "scope": "general",
+     "affected": [
+      "agentfront enclave: < 2.19.0"
+     ],
+     "cwe": [
+      "CWE-1395"
+     ],
+     "cwe_names": {},
+     "severity": "HIGH",
+     "cvss": {
+      "version": "4.0",
+      "score": 8.2,
+      "severity": "HIGH"
+     },
+     "fixed_in": [],
+     "nvd_patch_reference": false,
+     "published": "2026-12-08T17:17:23+00:00",
+     "exploited": false,
+     "sources": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-129310",
+      "https://www.cve.org/CVERecord?id=CVE-2026-129310"
+     ],
+     "found_via": [
+      "NVD keyword 'AI agent'"
+     ],
+     "paragraph": "CVE-2026-129310. Scope: general AI and agent software. Affected: agentfront enclave: < 2.19.0. Category: CWE-1395. Severity: High, CVSS 4.0 base score 8.2. Exploitation: Not confirmed: not in CISA's Known Exploited Vulnerabilities catalogue at 2026-12-11T14:52:45+00:00. Patch: No fixed version stated in the source. Published: 2026-12-08. Found via: NVD keyword 'AI agent'. Source: https://nvd.nist.gov/vuln/detail/CVE-2026-129310, https://www.cve.org/CVERecord?id=CVE-2026-129310."
+    }
+   ],
+   "text": null,
+   "sources_checked": [
+    {
+     "source": "hermes-agent pyproject.toml",
+     "status": "ok",
+     "dependencies": 47
+    },
+    {
+     "source": "OSV",
+     "status": "ok",
+     "packages_checked": 48
+    },
+    {
+     "source": "NVD",
+     "status": "ok",
+     "keywords_checked": 6,
+     "keywords_total": 6,
+     "requests": 6
+    },
+    {
+     "source": "CISA KEV",
+     "status": "ok",
+     "catalogue_version": "2026.12.10"
+    },
+    {
+     "source": "OSV hermes-agent advisories",
+     "status": "ok"
+    },
+    {
+     "source": "GitHub release tags",
+     "status": "ok"
+    },
+    {
+     "source": "PyPI",
+     "status": "ok"
+    }
+   ],
+   "notes": []
+  }
+ ]
+}
